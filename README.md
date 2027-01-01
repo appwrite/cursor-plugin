@@ -1,7 +1,7 @@
 # Appwrite Cursor Plugin
 
 ![License](https://img.shields.io/badge/license-BSD--3--Clause-blue.svg?style=flat-square)
-![Version](https://img.shields.io/badge/api%20version-2.7.2-blue.svg?style=flat-square)
+![Version](https://img.shields.io/badge/api%20version-2.8.2-blue.svg?style=flat-square)
 [![X Account](https://img.shields.io/badge/follow-%40appwrite-000000?logo=x&style=flat-square)](https://x.com/appwrite)
 [![Discord](https://img.shields.io/discord/564160730845151244?label=discord&style=flat-square)](https://appwrite.io/discord)
 
@@ -44,7 +44,7 @@ These skills work with Appwrite Review, which reviews GitHub pull requests and g
 | `appwrite-review-status` | Read the current tier, open findings, and filtered-out comments. Does not start a review. |
 | `appwrite-review-loop` | Fix the pull request until Appwrite Review grades it **Tier S** and no comments are left open. |
 | `appwrite-review-learn` | Reply on a finding with a lasting rule so Appwrite Review remembers it. |
-| `appwrite-review-setup` | Write `.hansi.json` and open a pull request onto the base branch. |
+| `appwrite-review-setup` | Write `appwrite.review.json` and open a pull request onto the base branch. |
 | `appwrite-review-threads` | Applies on its own: do not resolve Appwrite Review's threads. |
 
 The `review-threads` rule says the same for every chat: Appwrite Review clears its threads itself after a fix or a dismissal.
