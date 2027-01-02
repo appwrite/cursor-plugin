@@ -1,5 +1,9 @@
 # Change Log
 
+## 0.4.1
+
+* Updated: the Appwrite Review skills read and write `appwrite.review.json` instead of `.hansi.json`
+
 ## 0.4.0
 
 * Added: Appwrite Zero project setup flow (`npx appwrite-cli@latest zero`) across all ten SDK skills, the `appwrite-cli` skill, and the `deploy-site` and `deploy-function` commands
